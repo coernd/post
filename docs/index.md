@@ -1,6 +1,6 @@
 # Welcome to My Site
 
-This site is built purely with Markdown files on GitHub.
+This site is something.
 
 ## Pages
 - [About Me](about.md)
